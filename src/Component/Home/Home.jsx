@@ -63,6 +63,7 @@ const Home = () => {
         { value: 'kling ai', label: 'Modificar Video', url: 'https://app.klingai.com/global/omni/new' },
         { value: 'Narrar Google', label: 'Generar audio narrado', url: 'https://aistudio.google.com/app/generate-speech' },
         { value: 'mermaid.js.org', label: 'Generar mapa conceptual (Con codigo)', url: 'https://mermaid.js.org/syntax/flowchart.html' },
+        { value: 'Consensus', label: 'Consensus IA', url: 'https://consensus.app/' },
         { value: 'Medlm', label: 'Medlm', url: 'https://www.openevidence.com/' }
     ];
 
@@ -72,68 +73,68 @@ const Home = () => {
 
     const handleSubmit = async (event) => {
         event.preventDefault();
-    
-        if (option==="You") {
+
+        if (option === "You") {
             window.location.href = 'https://you.com/search?q=';
-            
-          } else if (option==="Perplexity") {
+
+        } else if (option === "Perplexity") {
             window.location.href = 'https://www.perplexity.ai/?q=';
-    
-          } else if (option==="txyz") {
+
+        } else if (option === "txyz") {
             window.location.href = 'https://app.txyz.ai/';
-    
-          }else if (option==="Copilot") {
+
+        } else if (option === "Copilot") {
             window.location.href = 'https://copilot.microsoft.com/';
-            
-            
-          }  else if (option==="Mistral") {
+
+
+        } else if (option === "Mistral") {
             window.location.href = 'https://chat.mistral.ai/chat';
-             
-          }else if (option==="Gemini") {
+
+        } else if (option === "Gemini") {
             window.location.href = 'https://bard.google.com/?hl=es';
-             
-          }else if (option==="Groq") {
+
+        } else if (option === "Groq") {
             "window.location.href = 'https://www.llama2.ai/';"
             window.location.href = 'https://console.groq.com/playground';
-             
-          }else if (option==="CodeLlama") {
+
+        } else if (option === "CodeLlama") {
             window.location.href = 'https://labs.perplexity.ai/';
-             
-          }else if (option==="ChatPDF") {
+
+        } else if (option === "ChatPDF") {
             window.location.href = 'https://chatwithpdf.ai/';
-             
-          }else if (option==="GPT") {
+
+        } else if (option === "GPT") {
             window.location.href = 'https://gpt.h2o.ai/?hp=chat&utm_source=h2o.ai&utm_medium=referral&utm_campaign=h2o-home-page-plg&_ga=2.2391152.1734232450.1694226193-377963146.1693494970';
-    
-          }  else if (option==="OpenA") {
+
+        } else if (option === "OpenA") {
             window.location.href = 'https://open-assistant.io/dashboard';
-    
-          }else if (option==="Grok") {
-              window.location.href = 'https://grok.com/';
-             
-          }else if (option==="Inflection") {
+
+        } else if (option === "Grok") {
+            window.location.href = 'https://grok.com/';
+
+        } else if (option === "Inflection") {
             window.location.href = 'https://pi.ai/discover';
-  
-          }else if (option==="deepseek") {
-              window.location.href = 'https://www.deepseek.com/';
 
-            }else if (option==="Qwen") {
-                window.location.href = 'https://chat.qwenlm.ai/';
+        } else if (option === "deepseek") {
+            window.location.href = 'https://www.deepseek.com/';
 
-            }else if (option==="Minimax") {
-                window.location.href = 'https://chat.minimax.io/';
+        } else if (option === "Qwen") {
+            window.location.href = 'https://chat.qwenlm.ai/';
 
-            }else if (option==="Kimi") {
-                window.location.href = 'https://www.kimi.com/';
-    
-          }else if (option==="Gemini2.5 (solo PC)") {
+        } else if (option === "Minimax") {
+            window.location.href = 'https://chat.minimax.io/';
+
+        } else if (option === "Kimi") {
+            window.location.href = 'https://www.kimi.com/';
+
+        } else if (option === "Gemini2.5 (solo PC)") {
             window.location.href = 'https://aistudio.google.com/app/prompts/new_chat';
-           
-        }else {
-            contador=o;
+
+        } else {
+            contador = o;
             alert("No selecciono ninguna de las alternativas");
-          }
-        };
+        }
+    };
 
     const handleLinkChange = (selectedLink) => {
         setLinkOption(selectedLink);
@@ -243,7 +244,7 @@ const Home = () => {
         {
             platform: "Mistral AI 10-1-2025 ",
             description: "Los usuarios conservan la propiedad de sus datos y outputs, pero deben garantizar que no violan la ley. No usa la información cargada ni la generada para entrenar modelos sin aviso."
-            
+
         },
         {
             platform: "Google 10-1-2025 ",
@@ -281,7 +282,7 @@ const Home = () => {
                             placeholder="Elige una opción"
                         />
                         <button type="boton" className="submit-button">Enviar</button>
-                        
+
                         <h6>Herramientas adicionales:</h6>
                         <Select
                             options={linkOptions}
@@ -289,10 +290,10 @@ const Home = () => {
                             className="select"
                             placeholder="Elige una herramienta"
                         />
-                        
-                    <p>Cada una de las alternativas puede cambiar sus políticas de uso.</p>
+
+                        <p>Cada una de las alternativas puede cambiar sus políticas de uso.</p>
                     </form>
-                    
+
                 </section>
 
                 <h4>Políticas de Privacidad</h4>
@@ -316,29 +317,29 @@ const Home = () => {
                     </Carousel>
                 </section>
 
-                <div className="card2" > 
-                <h4>Mejora tu experiencia</h4>
-                {cards2.map(({ id, title, text, text2, text3, text4, text5, text6 }) => (
-                    <Card2 key={id} title={title} text={text} text2={text2} text3={text3} text4={text4} text5={text5} text6={text6} />
-                ))}
-               </div>
+                <div className="card2" >
+                    <h4>Mejora tu experiencia</h4>
+                    {cards2.map(({ id, title, text, text2, text3, text4, text5, text6 }) => (
+                        <Card2 key={id} title={title} text={text} text2={text2} text3={text3} text4={text4} text5={text5} text6={text6} />
+                    ))}
+                </div>
 
 
-                
+
                 <section className="card2" id="Noticias">
                     <h4>Recursos y noticias</h4>
                     <Carousel className="carousel">
-                    {cards3.map(({ id, title, text, image }) => (
-                        <Card key={id} imageSource={image} title={title} text={text} />
-                    ))}
+                        {cards3.map(({ id, title, text, image }) => (
+                            <Card key={id} imageSource={image} title={title} text={text} />
+                        ))}
                     </Carousel>
                 </section>
-                
-                
+
+
             </main>
-           
+
             <Footer />
-            
+
         </div>
     );
 };
