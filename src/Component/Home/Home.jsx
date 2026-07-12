@@ -64,6 +64,7 @@ const Home = () => {
         { value: 'Narrar Google', label: 'Generar audio narrado', url: 'https://aistudio.google.com/app/generate-speech' },
         { value: 'mermaid.js.org', label: 'Generar mapa conceptual (Con codigo)', url: 'https://mermaid.js.org/syntax/flowchart.html' },
         { value: 'Consensus', label: 'Consensus IA', url: 'https://consensus.app/' },
+        { value: 'Openart', label: 'Openart', url: 'https://openart.ai/' },
         { value: 'Medlm', label: 'Medlm', url: 'https://www.openevidence.com/' }
     ];
 
