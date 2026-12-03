@@ -65,7 +65,9 @@ const Home = () => {
         { value: 'mermaid.js.org', label: 'Generar mapa conceptual (Con codigo)', url: 'https://mermaid.js.org/syntax/flowchart.html' },
         { value: 'Consensus', label: 'Consensus IA', url: 'https://consensus.app/' },
         { value: 'Openart', label: 'Openart', url: 'https://openart.ai/' },
-        { value: 'Medlm', label: 'Medlm', url: 'https://www.openevidence.com/' }
+        { value: 'Medlm', label: 'Medlm', url: 'https://www.openevidence.com/' },
+        { value: 'Medlm', label: 'Medlm2', url: 'https://www.verahealth.ai/es' },
+        { value: 'Medlm', label: 'Medlm3', url: 'https://glass.health/new' }
     ];
 
     useEffect(() => {
